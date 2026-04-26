@@ -1,0 +1,33 @@
+# Virtual environments
+env/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Large datasets
+*.csv
+
+# BERTopic models
+bert_topic_modeling/best_bert_topic_model
+
+# LDA models
+lda_analysis/best_lda_model.model
+lda_analysis/best_lda_model.model.*
+
+# Visualization screenshots / generated assets
+*.png
+*.npy
+lda_analysis/vizualization_results/
+
+# ML models
+*.pt
+*.pth
+*.bin
+*.pkl
+*.model
+
+# Logs
+*.log
+.ipynb_checkpoints/

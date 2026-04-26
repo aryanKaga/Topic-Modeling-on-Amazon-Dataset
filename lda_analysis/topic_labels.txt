@@ -1,0 +1,68 @@
+
+=======================================================
+  LDA Topic Labels — generated 2026-04-26 10:48:00
+  Model : google/flan-t5-small
+  Topics: 20
+=======================================================
+
+Topic   0: Christmas Gift, Gift, Birthday, Son, Wife, Daughter
+  Keywords : christmas, present, gift, birthday, son, wife, daughter, thanks, hermes, shopped
+
+Topic   1: Negative
+  Keywords : review, product, negative, star, post, feedback, write, leave, bad, honest
+
+Topic   2: Cheap Chinese Food
+  Keywords : cheap, china, fantastic, awesome, reasonable, speed, round, junk, trusted, crap
+
+Topic   3: Return The Item
+  Keywords : return, item, refund, back, returned, sent, wrong, send, ups, policy
+
+Topic   4: Customer, Customer, Customer, Polite
+  Keywords : horrible, kid, usa, costumer, toy, client, outstanding, enjoy, toilet, polite
+
+Topic   5: Amazon.com Card, Credit, Gift, Charge
+  Keywords : account, amazon, card, credit, gift, money, bank, order, charge, payment
+
+Topic   6: Damaged, Damaged, Box
+  Keywords : box, damaged, ordered, packaging, arrived, food, came, broken, opened, large
+
+Topic   7: Ordered, Delivered, Said
+  Keywords : order, day, item, amazon, refund, ordered, would, delivered, told, said
+
+Topic   8: Buy A Product From Amazon For A Party
+  Keywords : amazon, product, seller, item, buy, purchase, price, party, sell, bought
+
+Topic   9: Customer Service, Time, Phone, Issue
+  Keywords : call, customer, service, time, phone, help, chat, issue, get, told
+
+Topic  10: Email Address, Number, Phone Number, Received
+  Keywords : amazon, email, address, number, phone, sent, customer, information, received, contact
+
+Topic  11: Amazon.com Prime
+  Keywords : prime, amazon, day, delivery, shipping, get, time, order, item, free
+
+Topic  12: Customer Service
+  Keywords : customer, service, amazon, worst, company, never, care, ever, bad, experience
+
+Topic  13: Book, Fan, Dvd
+  Keywords : book, fan, dvd, packed, helped, prefer, fresh, everytime, article, tool
+
+Topic  14: A Pair Of Shoes And A Pair Of Plastic Bags
+  Keywords : size, camera, shoe, pair, bag, baby, plastic, port, superb, wear
+
+Topic  15: Ive
+  Keywords : absolutely, cant, wont, rubbish, complaint, courier, disgusting, shocking, ive, machine
+
+Topic  16: Review, Release, Global, Comparison
+  Keywords : found, text, review, release, global, comparison, continually, fairly, seattle, usb
+
+Topic  17: Delivery, Package, Driver, Delivery, Home
+  Keywords : delivery, package, driver, amazon, delivered, parcel, door, deliver, left, house
+
+Topic  18: Amazon Always, Great, Good, Service, Price, Love
+  Keywords : amazon, always, great, good, service, price, love, time, product, delivery
+
+Topic  19: Amazon Likes People
+  Keywords : amazon, company, like, people, customer, would, one, get, know, business
+
+=======================================================

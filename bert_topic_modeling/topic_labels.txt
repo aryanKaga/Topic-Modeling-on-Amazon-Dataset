@@ -1,0 +1,617 @@
+
+=======================================================
+  BERTopic Labels — generated 2026-04-26 09:55:14
+  Model : google/flan-t5-small
+  Topics: 203
+=======================================================
+
+Topic   0: Drivers And Parcels In A House
+  Keywords : driver, door, drivers, parcel, left, parcels, house, handed, packages, delivery
+
+Topic   1: Identity Theft
+  Keywords : account, password, number, phone number, locked, card, phone, log, bank, access
+
+Topic   2: Review For The New York Times
+  Keywords : review, reviews, negative, guidelines, write, posted, honest, leave, post, removed
+
+Topic   3: Delivery Date
+  Keywords : date, delivery date, delivery, late, day, stock, dates, delayed, delivered, days
+
+Topic   4: Title Of Site
+  Keywords : books, book, kindle, published, read, volume, title, new, ordered, site
+
+Topic   5: Gift Card
+  Keywords : gift, gift card, card, cards, gift cards, balance, account, credit, money, credit card
+
+Topic   6: Returns Received
+  Keywords : return, refund, label, returned, received, seller, returns, told, ups, said
+
+Topic   7: Delivery Of A Bed
+  Keywords : bed, fast, fast delivery, fast shipping, quick delivery, delivery, quick, delivery fast, excellent, super fast
+
+Topic   8: Prime Delivery For A Day
+  Keywords : prime, day, day delivery, delivery, late, pay prime, prime member, days, member, prime delivery
+
+Topic   9: Free Trial Of A Free Trial
+  Keywords : trial, prime, subscription, free trial, membership, charged, charge, cancel, prime membership, free
+
+Topic  10: Updated: Shipped, Canceled And Delivered
+  Keywords : cancel, day, delivered, said, arrive, days, delivery, items, shipped, cancelled
+
+Topic  11: Price Of Goods And Services
+  Keywords : prime, membership, shipping, prime membership, day, pay prime, day shipping, paying, days, paying prime
+
+Topic  12: Phones And Tablets Sold On Samsung
+  Keywords : phone, iphone, mobile, samsung, case, phones, refund, az, guarantee, seller
+
+Topic  13: Star Customer
+  Keywords : star, stars, zero, zero stars, worst, zero star, deserve, star customer, package, goods
+
+Topic  14: Best Online Shopping Site
+  Keywords : best, best online, shopping, online, site, shop, online shopping, online store, best shopping, shopping site
+
+Topic  15: Help Customers With A Costumer Problem
+  Keywords : support, worst, help, problem, worst customer, minutes, solve, supervisor, experience customer, costumer
+
+Topic  16: Product Defective
+  Keywords : defective, sent wrong, seller, replacement, sent, return, faulty, recommend, description, wrong
+
+Topic  17: Service Is Best For A Customer
+  Keywords : excellent, excellent service, service service, problems, best customer, service best, class, notch, perfect, best
+
+Topic  18: Bad Service
+  Keywords : worst customer, worst, bad service, poor service, bad, poor, terrible, service worst, rude, awful
+
+Topic  19: Return Of Mouse From Laptop
+  Keywords : laptop, game, computer, hub, return, mouse, refund, said, ordered, new
+
+Topic  20: Price Of Euros In Europe
+  Keywords : euros, price, europe, better, french, prices, indian, problems, years, costs
+
+Topic  21: Label For Ups
+  Keywords : ups, return, label, box, tracking, refund, received, labels, ups store, didnt
+
+Topic  22: Warranty On A Kindle Tablet
+  Keywords : kindle, tablet, warranty, books, book, new, download, device, unlimited, replacement
+
+Topic  23: Price And Price Of A Cart
+  Keywords : price, cart, problems, subscribe save, advertised, ordering, sale, subscribe, issues, problem
+
+Topic  24: Addresses And Addresses For Wrong Addresses
+  Keywords : address, wrong address, dpd, delivered, change, wrong, home, default, addresses, delivery
+
+Topic  25: Prime Service
+  Keywords : prime, delivery prime, movies, quick, prime service, fast, service prime, free, quick delivery, worth
+
+Topic  26: Chat Bot
+  Keywords : chat, person, bot, questions, cut, answer, chat customer, help, live chat, phone
+
+Topic  27: Oscars - Amazoncom
+  Keywords : shopping, amazoncom, products, best, online shopping, excellent, online, easy, price, competitive
+
+Topic  28: Hermes, Camera, Courier, Security, Parcel
+  Keywords : hermes, camera, cameras, courier, security, parcel, friday, wireless, useless, return
+
+Topic  29: Service: Excellent Service
+  Keywords : excellent service, excellent, easy, support, service excellent, service easy, easy return, choice, prices, products
+
+Topic  30: Fast Shipping Experience
+  Keywords : fast, shopping, quickly, shipping, products, prompt, fast delivery, recommend, fast shipping, experience
+
+Topic  31: Ordered For Black Friday
+  Keywords : worst, worst service, delivery service, bad, experience ordered, ordered, black friday, poor, failed, black
+
+Topic  32: Watching A Series Of Prime Video Shows
+  Keywords : watch, series, movies, video, prime video, watching, ads, tv, subscription, prime
+
+Topic  33: Best Service
+  Keywords : excellent service, service service, excellent, amazing, amazing service, service amazing, best, thanks, thank, happy
+
+Topic  34: On The English Language
+  Keywords : english, speak, help, understand, accent, speak english, terrible, barely speak, garbage, rude
+
+Topic  35: Language: English Language
+  Keywords : english, speak, understand, understand english, speak english, language, reps, agents, usa, speaking
+
+Topic  36: Pay Prime For Day Shipping
+  Keywords : day shipping, shipping, prime, day, prime day, shipping prime, days, pay prime, late, prime delivery
+
+Topic  37: Furniture And Accessories, And A Review
+  Keywords : furniture, table, seller, pm, pieces, broken, holes, covers, review, refused
+
+Topic  38: Crime Report: Police Report
+  Keywords : police, report, crime, police report, file, department, reference, file police, theft, stolen
+
+Topic  39: Shipments And Deliveries
+  Keywords : timely, arrived, timely manner, delivered time, doorstep, customs, ordered, expected, manner, shipping
+
+Topic  40: Boat Lost
+  Keywords : boat, didnt, delivery, lost, contacted, seller, replacement, date, package, multiple
+
+Topic  41: Black People Are A Racist.
+  Keywords : political, american, black, lives, free, million, business, bye, racist, white
+
+Topic  42: Helpline For Real People
+  Keywords : chat, helpline, real person, shipment, real, help, human, ai, rude, live chat
+
+Topic  43: Az Of Az Of Az Of
+  Keywords : guarantee, az, seller, return, claim, returned, refund, bot, label, return label
+
+Topic  44: Order A Pair Of Shoes
+  Keywords : shoes, size, pair, feet, boots, ordered pair, wrong size, ordered, sizes, pairs
+
+Topic  45: Bed Frame
+  Keywords : bed, base, sleep, frame, ordered, daughter, floor, seller, 3rd party, today
+
+Topic  46: Best Return Policy For Quick Delivery
+  Keywords : excellent, amazing, policy, quick delivery, returns, return policy, service return, easy, prices, awesome
+
+Topic  47: Product Delivery Experience
+  Keywords : satisfied, order time, products delivery, experience, products, price, prices fast, prices, excellent, experience buying
+
+Topic  48: Apple Watches And Pros
+  Keywords : apple, pair, watch, pro, wireless, ordered, defective, replace, refund, phones
+
+Topic  49: Ups Fedex Delivery Window
+  Keywords : usps, ups, fedex, delivery, delivery window, deliver, ups fedex, wednesday, scheduled, window
+
+Topic  50: User Friendly Web Design
+  Keywords : easy, site, user, website, return customer, user friendly, web, design, best, navigate
+
+Topic  51: Fast Service
+  Keywords : reliable, fast, fast efficient, consistent, efficient, service fast, easy, untrustworthy, fast service, fast reliable
+
+Topic  52: Cheap Chinese Products From China
+  Keywords : china, chinese, cheap, cheap chinese, products, usa, selling, junk, coming, america
+
+Topic  53: Bezos | Definition Of Bezos
+  Keywords : workers, bezos, employees, greed, people, working, business, jeff bezos, treatment, world
+
+Topic  54: Chat And Cancel Orders
+  Keywords : agent, paypal, screenshots, chat, cancel, consent, agents, lost, centre, cancel order
+
+Topic  55: Orders Cancelled By Temu
+  Keywords : temu, cancel order, split, canceled, ordered, water, items ordered, shipment, cancelled, customers
+
+Topic  56: Charges For Bank Account
+  Keywords : bank, charged, payment, charges, charge, double, bank account, twice, charged twice, payments
+
+Topic  57: Covid 19 Of The Pandemic
+  Keywords : covid, covid19, pandemic, 19, shopping, period, slow, family, test, going
+
+Topic  58: How To Cancel A Refund
+  Keywords : refunds, refund, money, money taken, cancelled, refund returned, refund account, order cancelled, takes, weeks
+
+Topic  59: Echo On Alexa
+  Keywords : alexa, echo, dot, music, device, devices, speaker, google, playing, connected
+
+Topic  60: Pathetic App
+  Keywords : app, global, pathetic, uk, online company, trouble, damaged transit, choosing, shower, products
+
+Topic  61: Weight Is In The Lockers Of Apartments, Complex And Apartment
+  Keywords : locker, apartment, code, deliveries, complex, smile, location, package, collect, weight
+
+Topic  62: Customer Support For Laptops In India
+  Keywords : india, customer support, support, laptop, 17, consumer, indian, tax, ur, 2000
+
+Topic  63: Yodel Shipping Costs
+  Keywords : uk, australia, shipping cost, customs, shipped, costs, deliver time, pages, unreliable, yodel
+
+Topic  64: Matches For A Price Match
+  Keywords : quickly, condition, packed, perfect, quick, match, items come, competitive, price match, arrived
+
+Topic  65: Credit Card
+  Keywords : card, bank, payment, debit, debit card, credit card, credit, updated, cancelled, orders
+
+Topic  66: Trustpilot Rating Is False And Untrustworthy
+  Keywords : rating, fake, trustpilot, low, trustworthy, 17, untrustworthy, products, dreadful, star
+
+Topic  67: Jeff Bezos
+  Keywords : bezos, jeff bezos, jeff, insurance, living, government, monkeys, workers, rich, men
+
+Topic  68: Prime Video Membership
+  Keywords : prime, prime video, prime membership, high street, movies, video, music, membership, checkout, access account
+
+Topic  69: Samsung Samsung Wall And
+  Keywords : tv, samsung, wall, unit, arrived, parts, request, screen, wait month, rejected
+
+Topic  70: Prime Membership
+  Keywords : prime, prime member, member, prices, prime membership, membership, year, charge prime, fun, stores
+
+Topic  71: All Things Shipping
+  Keywords : free, postage, postal, shipping, prices, usually, high, deliveries time, costs, deliveries
+
+Topic  72: Refurbished Watch In Box From New
+  Keywords : watch, smart, cc, refurbished, new, return, box, replacement, returned, working
+
+Topic  73: Vacuum, Lost, Products, Lost, Items
+  Keywords : vacuum, price, plastic, purchasing, seller, lost, items, died, refund, send items
+
+Topic  74: Contact Seller For Refund
+  Keywords : seller, az, thirdparty, contact seller, refund, wrong sent, returned, weeks, washing, return
+
+Topic  75: Disagreement
+  Keywords : workers, employees, friends family, yall, friends, jobs, hate, treat, absolutely horrible, justify
+
+Topic  76: Closed Account
+  Keywords : closed, account, account closed, closed account, accounts, email, reason, business account, close, suspicious activity
+
+Topic  77: Free Prime Membership
+  Keywords : membership, prime membership, prime, annual, movie, prime items, items, charge prime, tax, free
+
+Topic  78: Electricity In The Past 30 Days
+  Keywords : electric, wife, past 30, 30 days, thank, offered refund, thinking, reorder, recommend, locate
+
+Topic  79: Range Products And Prices
+  Keywords : range products, prices, brilliant, range, selection, excellent, products, best, make sure, sure check
+
+Topic  80: Free Shipping Free Shipping
+  Keywords : free delivery, free, free shipping, shipping, shoes, check, usd, eligible, delivery, cart
+
+Topic  81: Delivery Of Royal Mail On Sunday
+  Keywords : prime, delivery, royal mail, date, royal, sunday, mail, day, told, showed
+
+Topic  82: Membership And Renewal Of Prime Members
+  Keywords : membership, prime membership, prime, cancel prime, cancel, benefits, prime member, renew prime, member years, member
+
+Topic  83: Faulty Lights Return To April
+  Keywords : light, lights, led, white, april, return, faulty, description, entire order, refund
+
+Topic  84: Reviews And Review
+  Keywords : reviews, bad reviews, honestly, trustpilot, negative reviews, arrive time, bad, quickly, review, sure
+
+Topic  85: Save Your Money On Ecommerce
+  Keywords : subscribe save, subscribe, save, ecommerce, marketplace, products, features, favorite, cheap, saved
+
+Topic  86: Delivery Delivered: Shipping Time
+  Keywords : shipping, higher, providers, adds, smooth, delivery delivered, prices, slowly, shipping time, 23 days
+
+Topic  87: Delivery Services For High Street
+  Keywords : toilet, paper, deliveries, quick, packages, bring, service quick, delivery services, fairly, high street
+
+Topic  88: Cleaner And Cleaning Products
+  Keywords : bottles, vacuum, bottle, entire order, operator, replacement order, cleaner, feed, order just, hope
+
+Topic  89: Shop Online For Electronics
+  Keywords : shop, shop online, place shop, amazoncom, electronics, look, check, disappointed, site, books
+
+Topic  90: Ad In Amazonit
+  Keywords : non, euro, ad, met, amazonit, 27, euros, van, printer, man
+
+Topic  91: Faulty Tax Refund
+  Keywords : tax, safety, refund, faulty, drops, seller, health, mistake, order cancelled, stole
+
+Topic  92: Packages Delivered To House
+  Keywords : packages, middle, prime, sept, door, house, delivered, worst, instructions, packages delivered
+
+Topic  93: Credit Card Details
+  Keywords : account, bank, details, payments, history, 70, card, payment, space, deleted
+
+Topic  94: Experience Time
+  Keywords : experience time, experience, worst experience, bad experience, better company, mental health, far worst, life, departments, tough
+
+Topic  95: Best Service, Best Staff, Best Service
+  Keywords : best, greatest, environment, staff, known, fantastic, poor experience, best service, modern, comfortable
+
+Topic  96: Summary Of A Scam
+  Keywords : points, payment, bank, said, scam, eligible, vacation, account, bills, accidentally
+
+Topic  97: Shop Online Best Online Shop
+  Keywords : online store, store, online, best, version, cheapest, recommended, count, excellent, shop
+
+Topic  98: Stops And Stops
+  Keywords : awesome, stop, favourite, just ordered, amazing, pleasure, fresh, stops, wonderful, brilliant
+
+Topic  99: Printer, Laptop, Warranty, Photos, Fedex
+  Keywords : printer, laptop, warranty, photo, fedex, valid, packaging, parts, original, desk
+
+Topic 100: A Remote In A Care Problem
+  Keywords : remote, stick, tv, work, refurbished, brands, promptly, frustrating, new, care problem
+
+Topic 101: Charges And Charges
+  Keywords : fraudulent, charge, double, trace, closed account, drops, loads, uk, items prime, fight
+
+Topic 102: Search Engine Optimization For The Website
+  Keywords : looking, website, site, value money, big dont, took long, relatively, want, requirements, goto
+
+Topic 103: Shippers Need A Fast Shipping Option
+  Keywords : fast, todays, technology, shipping items, age, store, speed, simple, pricing, easy
+
+Topic 104: Messages Sent By Shipper
+  Keywords : contacted said, shipper, contacted, color, arrived, post, ups, told, label, blaming
+
+Topic 105: Cleaner For A Customer
+  Keywords : filter, cleaner, horrible service, contacted told, awful customer, vacuum, second, handled, returns, mistake
+
+Topic 106: Refunds For Members
+  Keywords : discount, refund, joined, 60, 60 days, leadership, days, words, process, advised
+
+Topic 107: Updated: Shipment Of Dhl On Monday
+  Keywords : oct, dhl, shipment, monday, track package, tuesday, global, 21, updated, delivery
+
+Topic 108: Music Download
+  Keywords : music, student, download, unlimited, prime, audio, movies, score, features, afford
+
+Topic 109: Prime For 2day Shipping
+  Keywords : 2day shipping, prime, annual, 2day, favorite, free, saved, shopping, prime just, awesome
+
+Topic 110: Best Of Satisfied Customers
+  Keywords : excellent customer, best, appreciate, app, live, enjoyable, dream, smoothly, products prices, user friendly
+
+Topic 111: Shopping On Amazon.com
+  Keywords : shopping, fun, amazoncom, favorite, shop, web, deals, list, best, platform
+
+Topic 112: Prime Video
+  Keywords : prime, button, subscription, prime cancelled, proceed, video, batteries, pays, prime music, prime video
+
+Topic 113: Driver Delivery
+  Keywords : driver, drivers, deliver, prime, porch, address, nope, safe, package, corrected
+
+Topic 114: Preorder Slot Game
+  Keywords : game, preorder, release, bonus, games, pre, guarantee, appreciate, arrive day, days
+
+Topic 115: Bezos, Jeff, Bezo
+  Keywords : bezos, jeff, jeff bezos, trash, large company, interested, means, billionaire, respect, customers
+
+Topic 116: Prime Service Prime
+  Keywords : prime, service prime, streaming, life, deals, useful, benefits, makes, fantastic, movies
+
+Topic 117: Stocks Take A Week Of Prime
+  Keywords : prime, worse, worse worse, stock, takes week, negative, years prime, dropping, day prime, week
+
+Topic 118: A Lot Of Things Are Popular In A Variety Of Different
+  Keywords : shopping, prices, deals, competitive, best shopping, products customer, competitive prices, regular, particularly, lot
+
+Topic 119: Tracking And Tracking Shipment
+  Keywords : shipped, tracking, arrive, morning, delivered, update, status, suppose, day, night
+
+Topic 120: Star Customer Wanted A Refund
+  Keywords : zero, zero stars, prime, benefits, star, stars, rubbish, prime year, star customer, wanted refund
+
+Topic 121: Ask The Poor Waiter For Help
+  Keywords : asked wait, afraid, oct, poor, wait, acct, overnight, surely, worry, says delivered
+
+Topic 122: Clothing For Fast Delivery
+  Keywords : fast, clothing, place, site, trusted, easy, helpful, quick, vendors, prices
+
+Topic 123: Christmas Delivered To Mr. Lots
+  Keywords : mr, lots, packages, told sorry, christmas, delivered told, excellent, failure, shipment, whats point
+
+Topic 124: Business
+  Keywords : companys, mother, illegal, sell, merchant, profits, disabled, business, selling, things
+
+Topic 125: Ebay Prices
+  Keywords : ebay, prices, sell products, products, oil, im looking, cheapest, online, cheap, cheaper
+
+Topic 126: Shopping Online
+  Keywords : online shopping, variety, fast reliable, service support, shopping, online, 95, range products, prices, cheaper
+
+Topic 127: Anticipate On Ebay
+  Keywords : protection, ebay, supervisors, ignore, checkout, worst, tax, communication, amazons customer, experienced
+
+Topic 128: Cats Ahead Time
+  Keywords : cat, ahead time, pos, perfect condition, cat food, stock, stars, ahead, orders, problems
+
+Topic 129: Search For A Job
+  Keywords : searched, looking, prices, reasonable, search, gamble, say want, need, fast efficient, firm
+
+Topic 130: Science Fiction
+  Keywords : planet, supports, world, workers, garbage, allows, war, china, apple, god
+
+Topic 131: Christmas Charger
+  Keywords : 15 years, charger, maybe, xmas, delivers, generally, app, ill, things, deliveries
+
+Topic 132: Bottles With Id
+  Keywords : age, 18, id, bottle, common sense, hand, year old, photo, common, bottles
+
+Topic 133: Promotions For Small Business
+  Keywords : personal, discounts, poor, management, stars, deactivated, savings, companies, level, small business
+
+Topic 134: Christmas Toy Christmas
+  Keywords : christmas, toy, xmas, arrive time, son, youre, presents, time ordered, happy, arrived
+
+Topic 135: Shipping Label
+  Keywords : ups, package, tracking number, pickup, facility, representative, explained, representative told, film, told
+
+Topic 136: Negative
+  Keywords : rude, supervisor, painful, phone, extremely rude, nerve, service rep, help resolve, word, manager
+
+Topic 137: Order Cancelled
+  Keywords : 45, order canceled, canceled, did come, contained, cancelled, just said, oil, service got, service company
+
+Topic 138: Ordered Times
+  Keywords : ordered times, extremely poor, material, just send, smaller, clothing, color, showed, poor, main
+
+Topic 139: Customer Service Customer Cancels A Refund
+  Keywords : customer care, cancelled, service customer, refund, refund payment, doesnt say, going receive, seller refund, service trying, say customer
+
+Topic 140: Watching A Coffee Machine For 30 Days
+  Keywords : coffee, machine, washing, fraudulent, foods, keeping, view, 30 days, missing, drop
+
+Topic 141: Birthday Gift For A Grandson
+  Keywords : safety, seal, birthday, box, shower, bottle, grandson, tampered, birthday gift, supplier
+
+Topic 142: Blue Shirts Promote Life In Blues
+  Keywords : lives, blue, shirts, selling, promote, merchandise, disgrace, shame, promoting, black
+
+Topic 143: Delivery Company: Deliver Wrong Items
+  Keywords : deliver wrong, slower, errors, wrong items, order delivery, packing, delivery company, messed, eligible, deliver
+
+Topic 144: Business World And School
+  Keywords : company world, sold, school, section, best, variety, near, world, time look, store
+
+Topic 145: Best Customer List
+  Keywords : better customer, listing, handling, wonderful, best customer, mr, list, thankful, best, enjoyable
+
+Topic 146: Customer Service Is Rude
+  Keywords : worst customer, recieve, worst, worst service, service company, service ive, constantly, closed account, sales, rude
+
+Topic 147: Water Filter Unit, New Product
+  Keywords : filter, water, unit, walmartcom, sold, leaked, installed, wet, red, new
+
+Topic 148: Apple Ipad, Apple, Ipad, Cat Food,
+  Keywords : ipad, apple, amazonit, 2024, cat food, cat, scratched, november, checked, amazoni
+
+Topic 149: Range Of Products And Ideas
+  Keywords : range, wide range, affordable, range products, prices, wide, fast shipping, products, ideas, price
+
+Topic 150: Customer Service
+  Keywords : difficult, polite, worst, helpful, wont send, service long, said wont, couple items, wont buying, way customer
+
+Topic 151: Target Deals
+  Keywords : fast, shipping fast, shipping, shipping times, returning, transactions, fast shipping, cases, ebay, surface
+
+Topic 152: Service Number
+  Keywords : service number, customer care, number, care, connected, app, bounced, invest, inept, provide service
+
+Topic 153: Ordered Items Delivered, Delivered, Tally And
+  Keywords : items ordered, delivered received, said order, end day, stock, says delivered, real, collection, arrived, different
+
+Topic 154: Cheapest Experience
+  Keywords : horrible experience, delivery agent, absolutely, mentioned, screwed, zero, days refund, horrible, helping, opinion
+
+Topic 155: Acute Mental Health
+  Keywords : job, managers, employees, mental health, connected, story, mental, workers, lazy, training
+
+Topic 156: Day Delivery, Prime Delivery, Prime Day
+  Keywords : day delivery, day, saturday, prime delivery, prime day, prime, day promised, delivery, paying prime, come
+
+Topic 157: Prime Music
+  Keywords : music, prime music, prime, smile, movies, prime membership, membership, unlimited, penny, whats point
+
+Topic 158: Customer Service Products
+  Keywords : products customer, easy, excellent, reliable company, modern, leader, amazing company, mile, amazing, service products
+
+Topic 159: Search Engine Results
+  Keywords : search, engine, results, count, sell products, levels, hard, searching, page, easily
+
+Topic 160: Fast Service For Fast Delivery
+  Keywords : service fast, fast delivery, fast, consistently, brilliant, dog, quick, brilliant service, company delivery, course
+
+Topic 161: Get Refund For Days
+  Keywords : getting refund, days refund, refund, type, explanation, doesnt answer, affect, file, typing, business dont
+
+Topic 162: List Of French Business Failures
+  Keywords : list, fail, confident, france, built, alternative, business, beginning, selling, cover
+
+Topic 163: Electricity And Gas
+  Keywords : electric, chain, birthday, sons, order cancelled, cancelled, defective, stock, minute, right thing
+
+Topic 164: Promotion Of Free Delivery For A Country
+  Keywords : free delivery, 499, free, 35, minimum, postage, months ago, spend, 799, increase
+
+Topic 165: Helpline Number For 35 People
+  Keywords : helpline, phone number, 35, qualify, checkout, quick, number, free shipping, walmartcom, refunds
+
+Topic 166: Best Selection Products
+  Keywords : kit, excellent customer, recommended, screen, list, happy, researching, highly recommended, able order, selection products
+
+Topic 167: Unlocking Account
+  Keywords : zero, zero stars, phone number, leave zero, stick, account, locked, phone, locked account, stars
+
+Topic 168: Professionals, Product, Shipping Cost, Service
+  Keywords : efficient, excellent, professionalism, qualify, online retailer, products, shipping cost, provides, service excellent, overall
+
+Topic 169: Delivery Person Called A Delivery Person
+  Keywords : truck, delivery person, called spoke, agent, flat, going forward, delivery window, employee, missing, scheduled delivery
+
+Topic 170: Damaged Items
+  Keywords : refund, works, refund money, issues just, faulty, items refund, deceitful, 50, items damaged, dont company
+
+Topic 171: History Of Corona And Corona
+  Keywords : wear, china, info, disappointed, wasted hour, corona, just days, said shipped, stepped, called today
+
+Topic 172: Customer: The Phoned Customer Was A Buyer And 3
+  Keywords : july, phoned customer, 24, seller, 3rd party, 400, reply, compensation, executive, person
+
+Topic 173: Safety Of Vans And Incompetent People
+  Keywords : dangerous, safety, potentially, surgery, customer servicei, vans, incompetent, fighting, did refund, old
+
+Topic 174: Peptide-facial Dissuades
+  Keywords : principle, despatched, discount, scammed, standards, advertised, 40, claimed, note, web
+
+Topic 175: Contacts With Robots, Human And Robots
+  Keywords : ai, computers, contact, robot, human, corporate, youd think, services, youd, just left
+
+Topic 176: Restocking Fee
+  Keywords : restocking, restocking fee, fee, return, shipping costs, wanted return, didnt work, returned, refunds, sales
+
+Topic 177: False, Fake, Or Counterfeit Things
+  Keywords : fake, counterfeit, goods, lines, research, sell, products, trust pilot, green, seal
+
+Topic 178: Credit Card And Credit Card
+  Keywords : bank, charges, pending, card, credit card, authorization, card account, usd, credit, contact bank
+
+Topic 179: Wait Week Voucher
+  Keywords : wait week, voucher, supports, market place, uk, tools, laws, dear, dont receive, valid
+
+Topic 180: International Shipping Site
+  Keywords : international, website, competitive, device, excellent, prices, times items, sent items, shipping, dozens
+
+Topic 181: Supermarket Platform
+  Keywords : user, supermarket, platform, thing dont, prices fast, collecting, user friendly, memory, inferior, variety products
+
+Topic 182: Batteries Arrive On Tuesday At 10
+  Keywords : ups, 10pm, tuesday, batteries, arrive, june, arrive day, common, hours, saturday
+
+Topic 183: Prime Time
+  Keywords : fast delivery, prime time, need prime, best thing, need, items cheaper, fast free, prime, returns easy, cheaper
+
+Topic 184: Ordering A Different Item.
+  Keywords : useful, selection, buys, easy, order need, transparent, service easy, need pay, different items, family friends
+
+Topic 185: China Deliveries On A High Premium
+  Keywords : china, cases, premium, express, delivery times, waited, free delivery, sellers, wrote, suffered
+
+Topic 186: Investigating A Christmas Present
+  Keywords : shall, pictures, eve, bag, seal, investigation, material, present, christmas present, removed
+
+Topic 187: Pilot: Prime Time Pilot
+  Keywords : prime prime, prime, prime time, comfortable, trust pilot, worth money, prime worth, pilot, designed, beat
+
+Topic 188: Cheating On The Network
+  Keywords : costumer, replies, cheating, 34, zero, refund money, items week, violate, network, customers anymore
+
+Topic 189: Bs Don't Understand
+  Keywords : bs, dont understand, issues just, email address, service shocking, faulty, violate, defective, run business, pay money
+
+Topic 190: Refurbished Super For The Price
+  Keywords : super, priced, difference, refurbished, lower, price, fantastic, lot, 2nd, going make
+
+Topic 191: Customer Service Complaints
+  Keywords : timely, hand, 2500, enjoyable, service email, complaints, best service, complain, beautiful, delivery guys
+
+Topic 192: Scammers And Scammers In England
+  Keywords : thieves, scammers, transferred, english, supervisor, disconnected, alert, spoke, scam, management
+
+Topic 193: A Credit Card Has Been Damaged Or Otherwise Defective But Would Be
+  Keywords : gift card, gift, card, response, priority, refund, original, agent, clothing, book
+
+Topic 194: Gotta Renew Prime
+  Keywords : gotta, renewing prime, prime, pay, renewing, pay prime, basic, cancelling prime, tv, result
+
+Topic 195: People With Anxiety And Depression
+  Keywords : years problems, issues, friends, years, customer years, usually pretty, overall, anxiety, problems, worried
+
+Topic 196: Collection Of High-quality International Records
+  Keywords : international, materials, firstly, rate, rated, customs, mr, record, big, constantly
+
+Topic 197: Benefits Of Membership
+  Keywords : benefits, prime membership, membership, 2day shipping, select, 2day, covid, prime, youre, sucks
+
+Topic 198: Transportation Agent Arrives At Carrier Facility
+  Keywords : carrier, facility, american, package arrived, april, pm, package, delivery agent, arrived, processed
+
+Topic 199: Customers Service And Answers.
+  Keywords : customer services, frustrated, answering, hub, disconnected, services, answered, proper, application, talk
+
+Topic 200: Disgraceful Delivery Of A Parcel
+  Keywords : parcel, make complaint, police, code, disgraceful, marked delivered, complaints, guy, delivery people, prove
+
+Topic 201: Switching To A Company
+  Keywords : switch, amazing company, insurance, competitive, world, comparison, trusting, receives, christmas presents, order ive
+
+Topic 202: Party In The Modern Day
+  Keywords : brilliant, party sellers, prime, party, company got, brilliant service, trainers, prime member, items come, modern
+
+=======================================================
